@@ -14,8 +14,8 @@ All notable changes to the LaunchDarkly Electron SDK will be documented in this 
 
 ## [1.6.2] - 2021-06-09
 ### Fixed:
-- Events for the [LaunchDarkly debugger](https://docs.launchdarkly.com/home/flags/debugger) are now properly pre-processed to omit private user attributes, as well as enforce only expected top level attributes are sent.
-- Events for the [LaunchDarkly debugger](https://docs.launchdarkly.com/home/flags/debugger) now include the index of the variation responsible for the evaluation result.
+- Events for the [LaunchDarkly debugger](https://launchdarkly.com/docs/home/releases/live-events?utm_source=github&utm_medium=sdk_changelog&utm_campaign=devrel&utm_term=electron_client_sdk&utm_content=electron_client_sdk_changelog) are now properly pre-processed to omit private user attributes, as well as enforce only expected top level attributes are sent.
+- Events for the [LaunchDarkly debugger](https://launchdarkly.com/docs/home/releases/live-events?utm_source=github&utm_medium=sdk_changelog&utm_campaign=devrel&utm_term=electron_client_sdk&utm_content=electron_client_sdk_changelog) now include the index of the variation responsible for the evaluation result.
 
 
 ## [1.6.1] - 2021-04-05
